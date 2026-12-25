@@ -1,0 +1,16 @@
+# Ambiente virtual
+venv/
+
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# VS Code e sistema
+.vscode/
+Thumbs.db
+
+# Dados e segredos
+*.xlsx
+*.csv
+.env
